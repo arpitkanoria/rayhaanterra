@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17130f">
+  <title>Rayhaan Terra — A Camden Market Memory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 18px;
+      display: flex; align-items: center; justify-content: center;
+      color: #e8e4d5; background:
+        radial-gradient(ellipse at 50% 0%, rgba(164,139,83,.22), transparent 55%),
+        linear-gradient(145deg, #18251d, #0b120e 74%);
+      font-family: 'DM Sans', sans-serif;
+    }
+    .card {
+      width: min(100%, 540px); position: relative; overflow: hidden;
+      padding: 54px 34px 42px; text-align: center;
+      border: 1px solid rgba(183,157,99,.52); border-radius: 4px;
+      background: linear-gradient(160deg, rgba(39,57,43,.96), rgba(15,25,19,.99));
+      box-shadow: 0 24px 80px rgba(0,0,0,.42);
+    }
+    .card:before, .card:after {
+      content: ""; position: absolute; left: 22px; right: 22px; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(183,157,99,.65), transparent);
+    }
+    .card:before { top: 18px; } .card:after { bottom: 18px; }
+    .eyebrow {
+      color: #c3ad78; text-transform: uppercase; letter-spacing: .28em;
+      font-size: 10px; font-weight: 500; margin-bottom: 24px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500;
+      font-size: clamp(48px, 12vw, 70px); line-height: .95;
+      letter-spacing: .015em; margin: 0; color: #eee9d9;
+    }
+    .subtitle {
+      margin-top: 16px; color: #c3ad78; font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; font-style: italic;
+    }
+    .ornament { color: #b99a5d; font-size: 19px; margin: 30px 0 26px; }
+    .story {
+      max-width: 410px; margin: 0 auto; color: #d9dfd1;
+      font-size: 15px; line-height: 1.95; font-weight: 300;
+    }
+    .story p { margin: 0 0 16px; }
+    .location {
+      margin-top: 32px; color: #c3ad78; text-transform: uppercase;
+      letter-spacing: .22em; font-size: 10px;
+    }
+    .footer {
+      margin-top: 13px; color: #a5ad9e; font-family: 'Cormorant Garamond', serif;
+      font-size: 17px; font-style: italic;
+    }
+    @media (max-width: 380px) { .card { padding: 48px 23px 38px; } .story { font-size: 14px; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">A memory from London</div>
+    <h1>Rayhaan<br>Terra</h1>
+    <div class="subtitle">A little discovery in Camden</div>
+    <div class="ornament">✦</div>
+    <section class="story">
+      <p>Papa and I were strolling through Camden Market in London when we came across a shop selling Middle Eastern perfumes.</p>
+      <p>We decided to buy two fragrances from the shop, and Rayhaan Terra was one of them.</p>
+      <p>As a lovely coincidence, the shop owner was also from Gujarat, India.</p>
+    </section>
+    <div class="ornament">✦</div>
+    <div class="location">Camden Market · London</div>
+    <div class="footer">A fragrance, a place, a memory.</div>
+  </main>
+</body>
+</html>
